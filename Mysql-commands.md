@@ -6,4 +6,6 @@ grant all privileges on *.* to 'username'@'localhost' identified by 'password';
 
 ## SQL database commands
 
-create table test (int unsigned auto_increment, primary key (id)) engine=innodb;
+create table test (int unsigned auto_increment, primary key (id)) engine=innodb; makes a table called test
+alter table test add body varchar(255) not null; alters the table and adds a new field called body which cannot be null
+desribe (tablename); shows all tables in the database
