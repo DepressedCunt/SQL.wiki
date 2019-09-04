@@ -25,3 +25,5 @@ select fält(*) from TABLE;
 use database;
 
 create database/table
+
+update tweet set body="Whatever the fuck", author="Whatever", updated_at = now() where id = 6;
