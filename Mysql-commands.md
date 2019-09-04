@@ -11,3 +11,13 @@ create table test (int unsigned auto_increment, primary key (id)) engine=innodb;
 alter table test add body varchar(255) not null; alters the table and adds a new field called body which cannot be null;
 
 desribe (tablename); shows all tables in the database;
+
+show database/table;
+
+insert into TABLE (fält) values (värden);
+
+select fält(*) from TABLE;
+
+use database;
+
+create database/table
