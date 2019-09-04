@@ -16,6 +16,8 @@ show database/table;
 
 insert into TABLE (fält) values (värden);
 
+alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
+
 select fält(*) from TABLE;
 
 use database;
